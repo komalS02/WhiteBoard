@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "strokes": [
+    {
+      "points": [[120, 360], [160, 330], [200, 320], [240, 330], [270, 360], [290, 400], [300, 440]],
+      "color": "#1E88E5",
+      "width": 6,
+      "z": 4
+    },
+    {
+      "points": [[900, 520], [940, 500], [980, 510], [1010, 540], [1040, 520], [1080, 500], [1120, 520], [1150, 545]],
+      "color": "#E53935",
+      "width": 8,
+      "z": 5,
+      "erasers": [
+        { "points": [[1010, 500], [1015, 560]], "width": 40 }
+      ]
+    }
+  ],
+  "shapes": [
+    {
+      "type": "rectangle",
+      "topLeft": [120, 160],
+      "bottomRight": [420, 300],
+      "color": "#111827",
+      "width": 6,
+      "z": 1
+    },
+    {
+      "type": "circle",
+      "topLeft": [520, 140],
+      "bottomRight": [700, 320],
+      "color": "#43A047",
+      "width": 6,
+      "z": 2
+    },
+    {
+      "type": "line",
+      "topLeft": [800, 300],
+      "bottomRight": [1150, 160],
+      "color": "#FB8C00",
+      "width": 8,
+      "z": 3
+    }
+  ],
+  "texts": [
+    {
+      "text": "Hello IFP!",
+      "position": [120, 60],
+      "color": "#111827",
+      "size": 64,
+      "z": 0
+    },
+    {
+      "text": "Rectangle   Circle   Line",
+      "position": [120, 560],
+      "color": "#6B7280",
+      "size": 40,
+      "z": 6
+    }
+  ]
+}

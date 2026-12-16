@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Landscape whiteboard screen: action bar on top, tool rail on the left, board filling
+    the rest. Every size comes from dimens.xml, which has phone, tablet (sw600dp) and
+    large-panel (sw800dp) versions. Both bars scroll if the screen is too small for them.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <!-- Top action bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/top_bar_height"
+            android:background="@drawable/bg_panel"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/screen_padding"
+            android:paddingEnd="@dimen/screen_padding">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/screen_padding"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/app_name"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/title_text" />
+
+            <HorizontalScrollView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:fillViewport="true"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical|end"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/action_undo"
+                        style="@style/ActionButton"
+                        android:text="@string/action_undo" />
+
+                    <TextView
+                        android:id="@+id/action_redo"
+                        style="@style/ActionButton"
+                        android:text="@string/action_redo" />
+
+                    <View style="@style/ActionDivider" />
+
+                    <TextView
+                        android:id="@+id/action_delete"
+                        style="@style/ActionButton"
+                        android:text="@string/action_delete" />
+
+                    <TextView
+                        android:id="@+id/action_clear"
+                        style="@style/ActionButton"
+                        android:text="@string/action_clear" />
+
+                    <!-- current zoom, just a label -->
+                    <TextView
+                        android:id="@+id/zoom_level"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/action_spacing"
+                        android:gravity="center"
+                        android:minEms="3"
+                        android:paddingStart="@dimen/action_padding"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/zoom_default"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/action_text" />
+
+                    <TextView
+                        android:id="@+id/action_reset_zoom"
+                        style="@style/ActionButton"
+                        android:contentDescription="@string/action_reset_zoom_description"
+                        android:text="@string/action_reset_zoom" />
+
+                    <View style="@style/ActionDivider" />
+
+                    <TextView
+                        android:id="@+id/action_open"
+                        style="@style/ActionButton"
+                        android:text="@string/action_open" />
+
+                    <TextView
+                        android:id="@+id/action_export"
+                        style="@style/ActionButton"
+                        android:text="@string/action_export" />
+
+                    <TextView
+                        android:id="@+id/action_save"
+                        style="@style/ActionButton.Primary"
+                        android:text="@string/action_save" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/screen_padding"
+            android:layout_weight="1"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <!-- Tool rail -->
+            <ScrollView
+                android:layout_width="@dimen/rail_width"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_panel"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/rail_padding">
+
+                    <TextView
+                        android:id="@+id/tool_select"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_select"
+                        android:text="@string/tool_select" />
+
+                    <TextView
+                        android:id="@+id/tool_pen"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_pen"
+                        android:text="@string/tool_pen" />
+
+                    <TextView
+                        android:id="@+id/tool_eraser"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_eraser"
+                        android:text="@string/tool_eraser" />
+
+                    <TextView
+                        android:id="@+id/tool_text"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_text"
+                        android:text="@string/tool_text" />
+
+                    <View style="@style/RailDivider" />
+
+                    <TextView
+                        android:id="@+id/tool_rectangle"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_rectangle"
+                        android:text="@string/tool_rectangle" />
+
+                    <TextView
+                        android:id="@+id/tool_circle"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_circle"
+                        android:text="@string/tool_circle" />
+
+                    <TextView
+                        android:id="@+id/tool_line"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_line"
+                        android:text="@string/tool_line" />
+
+                    <TextView
+                        android:id="@+id/tool_polygon"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_tool_polygon"
+                        android:text="@string/tool_polygon" />
+
+                    <!-- Only shown while the polygon tool is active. -->
+                    <TextView
+                        android:id="@+id/polygon_sides"
+                        style="@style/ToolButton"
+                        android:background="@drawable/bg_thumbnail"
+                        android:visibility="gone" />
+
+                    <View style="@style/RailDivider" />
+
+                    <TextView
+                        android:id="@+id/width_thin"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_width_thin"
+                        android:text="@string/width_thin" />
+
+                    <TextView
+                        android:id="@+id/width_medium"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_width_medium"
+                        android:text="@string/width_medium" />
+
+                    <TextView
+                        android:id="@+id/width_thick"
+                        style="@style/ToolButton"
+                        android:drawableTop="@drawable/ic_width_thick"
+                        android:text="@string/width_thick" />
+
+                    <View style="@style/RailDivider" />
+
+                    <LinearLayout style="@style/SwatchRow">
+                        <View
+                            android:id="@+id/color_black"
+                            style="@style/Swatch"
+                            android:contentDescription="@string/color_black" />
+                        <View
+                            android:id="@+id/color_red"
+                            style="@style/Swatch"
+                            android:contentDescription="@string/color_red" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/SwatchRow">
+                        <View
+                            android:id="@+id/color_blue"
+                            style="@style/Swatch"
+                            android:contentDescription="@string/color_blue" />
+                        <View
+                            android:id="@+id/color_green"
+                            style="@style/Swatch"
+                            android:contentDescription="@string/color_green" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/SwatchRow">
+                        <View
+                            android:id="@+id/color_orange"
+                            style="@style/Swatch"
+                            android:contentDescription="@string/color_orange" />
+                        <View
+                            android:id="@+id/color_purple"
+                            style="@style/Swatch"
+                            android:contentDescription="@string/color_purple" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- The board -->
+            <FrameLayout
+                android:id="@+id/board_container"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="@dimen/screen_padding"
+                android:layout_weight="1"
+                android:background="@drawable/bg_board"
+                android:padding="1dp">
+
+                <com.ifp.whiteboard.presentation.views.WhiteboardView
+                    android:id="@+id/whiteboard_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/tool_icon_size"
+    android:height="@dimen/tool_icon_size"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:fillColor="#FF000000" android:pathData="M6,3 L19,13 L13,13.6 L16.2,20.2 L13.9,21.3 L10.7,14.7 L6,18.5 Z" />
+</vector>

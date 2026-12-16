@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Whiteboard" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:navigationBarColor">@color/app_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <!-- A tool in the left rail: icon above a short label. -->
+    <style name="ToolButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">@dimen/tool_spacing</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="android:paddingTop">@dimen/tool_padding</item>
+        <item name="android:paddingBottom">@dimen/tool_padding</item>
+        <item name="android:gravity">center</item>
+        <item name="android:drawablePadding">2dp</item>
+        <item name="android:drawableTint">@color/tool_content</item>
+        <item name="android:textColor">@color/tool_content</item>
+        <item name="android:textSize">@dimen/tool_label_text</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:background">@drawable/bg_tool_button</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- A text button in the top bar. -->
+    <style name="ActionButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/action_button_height</item>
+        <item name="android:layout_marginStart">@dimen/action_spacing</item>
+        <item name="android:minWidth">@dimen/touch_target</item>
+        <item name="android:paddingStart">@dimen/action_padding</item>
+        <item name="android:paddingEnd">@dimen/action_padding</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/action_content</item>
+        <item name="android:textSize">@dimen/action_text</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:background">@drawable/bg_tool_button</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="ActionButton.Primary">
+        <item name="android:textColor">@color/primary_content</item>
+        <item name="android:background">@drawable/bg_primary_button</item>
+    </style>
+
+    <style name="ActionDivider">
+        <item name="android:layout_width">1dp</item>
+        <item name="android:layout_height">@dimen/touch_target</item>
+        <item name="android:layout_marginStart">@dimen/divider_margin</item>
+        <item name="android:layout_marginEnd">@dimen/divider_margin</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+
+    <style name="RailDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginTop">@dimen/divider_margin</item>
+        <item name="android:layout_marginBottom">@dimen/divider_margin</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+
+    <style name="Swatch">
+        <item name="android:layout_width">@dimen/swatch_size</item>
+        <item name="android:layout_height">@dimen/swatch_size</item>
+        <item name="android:layout_margin">@dimen/swatch_margin</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="SwatchRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+</resources>

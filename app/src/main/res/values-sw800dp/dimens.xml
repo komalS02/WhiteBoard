@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Interactive flat panels (65-85 inch) -->
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="panel_radius">18dp</dimen>
+    <dimen name="top_bar_height">76dp</dimen>
+    <dimen name="title_text">28sp</dimen>
+    <dimen name="action_button_height">60dp</dimen>
+    <dimen name="action_padding">20dp</dimen>
+    <dimen name="action_spacing">6dp</dimen>
+    <dimen name="action_text">20sp</dimen>
+    <dimen name="rail_width">124dp</dimen>
+    <dimen name="rail_padding">10dp</dimen>
+    <dimen name="touch_target">64dp</dimen>
+    <dimen name="tool_icon_size">38dp</dimen>
+    <dimen name="tool_label_text">16sp</dimen>
+    <dimen name="tool_padding">10dp</dimen>
+    <dimen name="tool_spacing">6dp</dimen>
+    <dimen name="tool_radius">12dp</dimen>
+    <dimen name="swatch_size">44dp</dimen>
+    <dimen name="swatch_margin">4dp</dimen>
+    <dimen name="swatch_ring">4dp</dimen>
+    <dimen name="swatch_border">1dp</dimen>
+    <dimen name="divider_margin">14dp</dimen>
+    <dimen name="dialog_padding">32dp</dimen>
+    <dimen name="dialog_text">22sp</dimen>
+    <dimen name="thumbnail_width">300dp</dimen>
+    <dimen name="thumbnail_height">169dp</dimen>
+    <dimen name="saved_boards_height">520dp</dimen>
+    <dimen name="board_hit_tolerance">16dp</dimen>
+    <dimen name="board_handle_radius">16dp</dimen>
+    <dimen name="board_selection_stroke">2.5dp</dimen>
+    <dimen name="board_selection_padding">10dp</dimen>
+</resources>

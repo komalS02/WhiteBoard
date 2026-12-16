@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablets -->
+<resources>
+    <dimen name="screen_padding">10dp</dimen>
+    <dimen name="panel_radius">14dp</dimen>
+    <dimen name="top_bar_height">60dp</dimen>
+    <dimen name="title_text">22sp</dimen>
+    <dimen name="action_button_height">48dp</dimen>
+    <dimen name="action_padding">14dp</dimen>
+    <dimen name="action_spacing">4dp</dimen>
+    <dimen name="action_text">16sp</dimen>
+    <dimen name="rail_width">96dp</dimen>
+    <dimen name="rail_padding">8dp</dimen>
+    <dimen name="touch_target">52dp</dimen>
+    <dimen name="tool_icon_size">28dp</dimen>
+    <dimen name="tool_label_text">13sp</dimen>
+    <dimen name="tool_padding">8dp</dimen>
+    <dimen name="tool_spacing">4dp</dimen>
+    <dimen name="tool_radius">10dp</dimen>
+    <dimen name="swatch_size">34dp</dimen>
+    <dimen name="swatch_margin">3dp</dimen>
+    <dimen name="swatch_ring">3dp</dimen>
+    <dimen name="swatch_border">1dp</dimen>
+    <dimen name="divider_margin">10dp</dimen>
+    <dimen name="dialog_padding">24dp</dimen>
+    <dimen name="dialog_text">18sp</dimen>
+    <dimen name="thumbnail_width">240dp</dimen>
+    <dimen name="thumbnail_height">135dp</dimen>
+    <dimen name="saved_boards_height">380dp</dimen>
+    <dimen name="board_hit_tolerance">12dp</dimen>
+    <dimen name="board_handle_radius">12dp</dimen>
+    <dimen name="board_selection_stroke">2dp</dimen>
+    <dimen name="board_selection_padding">8dp</dimen>
+</resources>

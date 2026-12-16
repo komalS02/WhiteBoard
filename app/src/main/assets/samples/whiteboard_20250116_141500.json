@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "strokes": [
+    {
+      "points": [[700, 420], [740, 400], [790, 395], [840, 405], [880, 430]],
+      "color": "#8E24AA",
+      "width": 6,
+      "z": 3
+    },
+    {
+      "points": [[880, 430], [860, 410]],
+      "color": "#8E24AA",
+      "width": 6,
+      "z": 4
+    },
+    {
+      "points": [[880, 430], [852, 436]],
+      "color": "#8E24AA",
+      "width": 6,
+      "z": 5
+    }
+  ],
+  "shapes": [
+    {
+      "type": "polygon",
+      "topLeft": [140, 200],
+      "bottomRight": [440, 480],
+      "color": "#1E88E5",
+      "width": 6,
+      "sides": 6,
+      "z": 1
+    },
+    {
+      "type": "polygon",
+      "topLeft": [960, 220],
+      "bottomRight": [1220, 480],
+      "color": "#E53935",
+      "width": 6,
+      "sides": 4,
+      "z": 2
+    }
+  ],
+  "texts": [
+    {
+      "text": "Polygons",
+      "position": [140, 60],
+      "color": "#111827",
+      "size": 64,
+      "z": 0
+    },
+    {
+      "text": "Hexagon: 6 sides\nSquare (rotated): 4 sides",
+      "position": [140, 540],
+      "color": "#111827",
+      "size": 40,
+      "z": 6,
+      "erasers": [
+        { "points": [[560, 560], [640, 560]], "width": 30 }
+      ]
+    }
+  ]
+}

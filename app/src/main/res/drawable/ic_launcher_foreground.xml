@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher foreground: a board with a scribble, inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,34 H78 Q82,34 82,38 V70 Q82,74 78,74 H30 Q26,74 26,70 V38 Q26,34 30,34 Z" />
+    <path
+        android:pathData="M34,62 Q40,44 46,56 T58,52 T72,44"
+        android:strokeWidth="4"
+        android:strokeColor="#2563EB"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,74 H58 V82 H50 Z" />
+</vector>

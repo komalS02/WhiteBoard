@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="@dimen/tool_icon_size"
+    android:height="@dimen/tool_icon_size"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:strokeColor="#FF000000" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeWidth="1.8" android:pathData="M4,20 L5.2,15.2 L15.5,4.9 Q16.6,3.8 17.8,4.9 L19.1,6.2 Q20.2,7.4 19.1,8.5 L8.8,18.8 Z" />
+    <path android:strokeColor="#FF000000" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeWidth="1.8" android:pathData="M13.5,6.9 L17.1,10.5" />
+</vector>

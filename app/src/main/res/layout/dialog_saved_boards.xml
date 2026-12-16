@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/saved_boards_height"
+    android:paddingStart="@dimen/dialog_padding"
+    android:paddingTop="@dimen/screen_padding"
+    android:paddingEnd="@dimen/dialog_padding">
+
+    <GridView
+        android:id="@+id/saved_boards_grid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:columnWidth="@dimen/thumbnail_width"
+        android:horizontalSpacing="@dimen/screen_padding"
+        android:numColumns="auto_fit"
+        android:stretchMode="spacingWidthUniform"
+        android:verticalSpacing="@dimen/screen_padding" />
+
+    <ProgressBar
+        android:id="@+id/saved_boards_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/saved_boards_empty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:text="@string/open_empty"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/dialog_text"
+        android:visibility="gone" />
+</FrameLayout>
